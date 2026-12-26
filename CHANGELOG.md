@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.6](https://github.com/cihelper/action-semanticrelease-npm/compare/v1.3.5...v1.3.6) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update actions ([40b5834](https://github.com/cihelper/action-semanticrelease-npm/commit/40b5834e2f53e698f271d817feda59bca1f7baf6))
+* respect false for npm-install ([82732b0](https://github.com/cihelper/action-semanticrelease-npm/commit/82732b02098d199c8d5c9d4a3d06cd216dda2790))
+
 ## [1.3.5](https://github.com/cihelper/action-semanticrelease-npm/compare/v1.3.4...v1.3.5) (2024-02-03)
 
 
