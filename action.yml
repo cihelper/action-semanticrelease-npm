@@ -66,7 +66,7 @@ runs:
       with:
         node-version: "${{ inputs.node-version }}"
     - name: Install npm dependencies
-      if: ${{ inputs.npm-install }}
+      if: ${{ inputs.npm-install == 'true' }}
       run: npm ci
       shell: sh
     - name: Get semantic-release version
@@ -79,8 +79,6 @@ runs:
       env:
         GITHUB_TOKEN: ${{ inputs.github-token }}
         NPM_TOKEN: ${{ inputs.npm-token }}
-        NPM_PREPARE_SCRIPT: ${{ inputs.npm-prepare-script }}
-        NPM_INSTALL: ${{ inputs.npm-install }}
       with:
         semantic_version: ${{ steps.semantic-release-version.outputs.version }}
         extra_plugins: "@cihelper/semanticrelease-preset-npm@1"
