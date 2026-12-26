@@ -62,7 +62,7 @@ runs:
   steps:
     - name: Setup Node
       if: ${{ inputs.node-version }}
-      uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+      uses: actions/setup-node@v7
       with:
         node-version: "${{ inputs.node-version }}"
     - name: Install npm dependencies
@@ -75,7 +75,7 @@ runs:
       run: "echo version=$(npm view @cihelper/semanticrelease-preset-npm dependencies.semantic-release) >> $GITHUB_OUTPUT"
     - name: Run semantic-release
       id: semantic-release
-      uses: cycjimmy/semantic-release-action@b12c8f6015dc215fe37bc154d4ad456dd3833c90 # v6.0.0
+      uses: cycjimmy/semantic-release-action@v8
       env:
         GITHUB_TOKEN: ${{ inputs.github-token }}
         NPM_TOKEN: ${{ inputs.npm-token }}
